@@ -1,31 +1,30 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
 import { motion } from "framer-motion";
 import {
   Shield,
   Leaf,
   AlertTriangle,
   Star,
-  Users,
-  ExternalLink,
   Search,
   BookOpen,
+  ArrowRight,
+  Layers,
+  ListChecks,
 } from "lucide-react";
-import { courses, categories } from "@/data/courses";
+import catalog from "@/data/courses/catalog.json";
+import { categories } from "@/data/courses";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+
+const courses = catalog as any[];
 
 const categoryIcons: Record<string, typeof Shield> = {
   ehsq: Shield,
   biology: Leaf,
   "risk-management": AlertTriangle,
-};
-
-const thumbnailGradients: Record<string, string> = {
-  ehsq: "from-orange-600 to-amber-500",
-  biology: "from-emerald-600 to-teal-500",
-  "risk-management": "from-primary to-secondary",
 };
 
 export default function TrainingPage() {
@@ -34,9 +33,9 @@ export default function TrainingPage() {
 
   const filtered = courses.filter((c) => {
     const matchCategory = activeCategory === "all" || c.category === activeCategory;
+    const q = search.trim().toLowerCase();
     const matchSearch =
-      c.title.toLowerCase().includes(search.toLowerCase()) ||
-      c.description.toLowerCase().includes(search.toLowerCase());
+      !q || c.title.toLowerCase().includes(q) || c.description.toLowerCase().includes(q);
     return matchCategory && matchSearch;
   });
 
@@ -51,14 +50,13 @@ export default function TrainingPage() {
                 EHSQ &amp; Biology Training
               </h1>
               <p className="mt-1 text-sm text-slate-500">
-                Professional certification courses in Environment, Health,
-                Safety &amp; Quality, Biological Sciences, and Risk Management
+                {courses.length} complete courses with text lessons and a quiz for every module.
               </p>
             </div>
             <div className="relative w-full sm:w-72">
               <Search className="absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
               <input
-                type="text"
+                type="search"
                 placeholder="Search courses..."
                 value={search}
                 onChange={(e) => setSearch(e.target.value)}
@@ -125,53 +123,51 @@ export default function TrainingPage() {
   );
 }
 
-function CourseCard({
-  course,
-  index,
-}: {
-  course: (typeof courses)[0];
-  index: number;
-}) {
+function CourseCard({ course, index }: { course: any; index: number }) {
   const Icon = categoryIcons[course.category] || Shield;
-  const thumbGrad = thumbnailGradients[course.category];
-  const link = course.href ?? `/contact?service=${encodeURIComponent(course.title)}`;
 
   return (
     <motion.a
-      href={link}
+      href={`/courses/${course.id}/`}
       initial={{ opacity: 0, y: 12 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-30px" }}
       transition={{ duration: 0.3, delay: (index % 8) * 0.04 }}
-      className="group flex cursor-pointer flex-col rounded-lg border border-slate-200 bg-white transition-shadow hover:shadow-lg"
+      className="group flex cursor-pointer flex-col overflow-hidden rounded-lg border border-slate-200 bg-white transition-shadow hover:shadow-lg"
     >
-      <div
-        className={`flex h-36 items-center justify-center rounded-t-lg bg-gradient-to-br ${thumbGrad}`}
-      >
-        <Icon className="h-14 w-14 text-white/40" />
+      <div className="relative flex h-36 items-center justify-center bg-emerald-50">
+        {course.image ? (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img
+            src={course.image}
+            alt={course.modules?.[0]?.imageCredit?.title || course.title}
+            className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+          />
+        ) : (
+          <Icon className="h-14 w-14 text-emerald-200" />
+        )}
+        {course.featured && (
+          <span className="absolute left-2 top-2 rounded bg-amber-100 px-2 py-0.5 text-[11px] font-bold text-amber-700">
+            Bestseller
+          </span>
+        )}
       </div>
 
       <div className="flex flex-1 flex-col p-4">
-        <div className="flex items-start justify-between gap-2">
-          <span className="truncate rounded bg-slate-100 px-2 py-0.5 text-[11px] font-medium text-slate-500">
-            {categories.find((c) => c.id === course.category)?.name}
-          </span>
-          {course.featured && (
-            <span className="shrink-0 rounded bg-amber-100 px-2 py-0.5 text-[11px] font-bold text-amber-700">
-              Bestseller
-            </span>
-          )}
-        </div>
+        <span className="truncate rounded bg-slate-100 px-2 py-0.5 text-[11px] font-medium text-slate-500">
+          {categories.find((c) => c.id === course.category)?.name}
+        </span>
 
         <h3 className="mt-2 text-sm font-bold leading-snug text-slate-800 line-clamp-2">
-          {course.title}
+          <Link href={`/courses/${course.id}/`} className="hover:text-emerald-700">
+            {course.title}
+          </Link>
         </h3>
-
         <p className="mt-1 text-xs text-slate-400">{course.instructor}</p>
 
         <div className="mt-1.5 flex items-center gap-2">
           <span className="text-sm font-bold text-amber-600">
-            {course.rating?.toFixed(1)}
+            {typeof course.rating === "number" ? course.rating.toFixed(1) : "—"}
           </span>
           <div className="flex items-center">
             {[1, 2, 3, 4, 5].map((s) => (
@@ -190,17 +186,27 @@ function CourseCard({
           </span>
         </div>
 
-        <div className="mt-1 text-xs text-slate-400">
-          {course.lectures} lectures &bull; {course.duration}
+        <div className="mt-1.5 flex gap-3 text-xs text-slate-400">
+          <span className="flex items-center gap-1">
+            <Layers className="h-3 w-3" /> {course.modules.length}
+          </span>
+          <span className="flex items-center gap-1">
+            <ListChecks className="h-3 w-3" /> {course.lectures}
+          </span>
+          <span>{course.duration}</span>
         </div>
 
-        <div className="mt-3 flex items-center justify-between border-t border-slate-100 pt-3">
-          <span className="text-lg font-bold text-slate-800">
-            ${course.price}
-          </span>
+        {course.modules?.[0]?.imageCredit && (
+          <p className="mt-2 line-clamp-2 text-[10px] text-slate-400">
+            Photo: {course.modules[0].imageCredit.title} ·{" "}
+            {course.modules[0].imageCredit.license}
+          </p>
+        )}
+
+        <div className="mt-auto flex items-center justify-between border-t border-slate-100 pt-3">
+          <span className="text-lg font-bold text-slate-800">${course.price}</span>
           <span className="flex items-center gap-1 text-xs font-semibold text-primary transition-colors group-hover:text-secondary">
-            {course.href ? "View course" : "Request info"}
-            <ExternalLink className="h-3 w-3" />
+            View course <ArrowRight className="h-3 w-3" />
           </span>
         </div>
       </div>

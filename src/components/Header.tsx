@@ -18,6 +18,7 @@ const mainLinks = [
 const moreLinks = [
   { label: "Initiatives", href: "#initiatives", anchor: true },
   { label: "Courses", href: "/courses", anchor: false },
+  { label: "Resources", href: "/resources", anchor: false },
   { label: "Portfolio", href: "/portfolio", anchor: false },
   { label: "Blog", href: "/blog", anchor: false },
   { label: "Contact", href: "/contact", anchor: false },

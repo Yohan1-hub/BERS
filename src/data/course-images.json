@@ -1,0 +1,944 @@
+{
+  "ics-100": {
+    "mod-4": {
+      "path": "/course-images/ics-100-mod-4.jpg",
+      "credit": {
+        "title": "West Virginia National Guard",
+        "creator": "The National Guard",
+        "license": "BY",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://www.flickr.com/photos/33252741@N08/43732035805",
+        "provider": "flickr"
+      }
+    },
+    "mod-2": {
+      "path": "/course-images/ics-100-mod-2.jpg",
+      "credit": {
+        "title": "Uzbekistan opens Public health Emergency Operation Center with support from U.S. Centers for Disease Control and Prevention.",
+        "creator": "CDC Global Health",
+        "license": "BY",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://www.flickr.com/photos/89075068@N07/51821027389",
+        "provider": "flickr"
+      }
+    },
+    "mod-3": {
+      "path": "/course-images/ics-100-mod-3.jpg",
+      "credit": {
+        "title": "Full Scale Exercise Day 1 - U.S. Army Garrison Humphreys, South Korea - 20 June 2012",
+        "creator": "USAG-Humphreys",
+        "license": "BY",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://www.flickr.com/photos/31687107@N07/7411519968",
+        "provider": "flickr"
+      }
+    },
+    "mod-1": {
+      "path": "/course-images/ics-100-mod-1.jpg",
+      "credit": {
+        "title": "Full Scale Exercise Day 1 - U.S. Army Garrison Humphreys, South Korea - 20 June 2012",
+        "creator": "USAG-Humphreys",
+        "license": "BY",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://www.flickr.com/photos/31687107@N07/7411519968",
+        "provider": "flickr"
+      }
+    },
+    "mod-5": {
+      "path": "/course-images/ics-100-mod-5.jpg",
+      "credit": {
+        "title": "140110-Z-TK422-5547",
+        "creator": "Oregon National Guard",
+        "license": "BY",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://www.flickr.com/photos/32031029@N03/11880862455",
+        "provider": "flickr"
+      }
+    },
+    "mod-6": {
+      "path": "/course-images/ics-100-mod-6.jpg",
+      "credit": {
+        "title": "Humanitarian experts from the Department for International Development and the United Nations receive a briefing ahead of a humanitarian needs assessment mission to Dominica.",
+        "creator": "DFID - UK Department for International Development",
+        "license": "BY",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://www.flickr.com/photos/14214150@N02/37218130861",
+        "provider": "flickr"
+      }
+    }
+  },
+  "first-aid": {
+    "mod-1": {
+      "path": "/course-images/first-aid-mod-1.jpg",
+      "credit": {
+        "title": "Standard First Aid Kit and Essential Emergency Medical Supplies 15",
+        "creator": "ABORISADEADETONA",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=179859323",
+        "provider": "wikimedia"
+      }
+    },
+    "mod-2": {
+      "path": "/course-images/first-aid-mod-2.jpg",
+      "credit": {
+        "title": "Chest compressions on CPR dummy during a American Red Cross CPR training class - participants practice their breathing technique and chest compressions during a CPR/AED class",
+        "creator": "Homeandgardners",
+        "license": "BY-SA",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "sourceUrl": "https://www.flickr.com/photos/35179993@N03/14209521616",
+        "provider": "flickr"
+      }
+    },
+    "mod-3": {
+      "path": "/course-images/first-aid-mod-3.jpg",
+      "credit": {
+        "title": "First Aid Kit",
+        "creator": "dlg_images",
+        "license": "BY",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://www.flickr.com/photos/131260238@N08/16800384582",
+        "provider": "flickr"
+      }
+    },
+    "mod-4": {
+      "path": "/course-images/first-aid-mod-4.jpg",
+      "credit": {
+        "title": "Chicago (ILL) River North, West Chicago Ave, CFD ' 11 - emergency medical services '",
+        "creator": "(vincent desjardins)",
+        "license": "BY",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://www.flickr.com/photos/44613506@N07/4824198506",
+        "provider": "flickr"
+      }
+    }
+  },
+  "fire-safety": {
+    "mod-2": {
+      "path": "/course-images/fire-safety-mod-2.jpg",
+      "credit": {
+        "title": "Buzza Building Evacuation",
+        "creator": "MPLSArchives",
+        "license": "BY",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://www.flickr.com/photos/133378306@N02/19731982869",
+        "provider": "flickr"
+      }
+    },
+    "mod-3": {
+      "path": "/course-images/fire-safety-mod-3.jpg",
+      "credit": {
+        "title": "firefighter",
+        "creator": "Swift Benjamin",
+        "license": "BY",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://www.flickr.com/photos/23792318@N00/1326505963",
+        "provider": "flickr"
+      }
+    },
+    "mod-1": {
+      "path": "/course-images/fire-safety-mod-1.jpg",
+      "credit": {
+        "title": "Sepia Grunge Sign - Fire Extinguisher",
+        "creator": "Free Grunge Textures - www.freestock.ca",
+        "license": "BY",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://www.flickr.com/photos/80497449@N04/10434666735",
+        "provider": "flickr"
+      }
+    },
+    "mod-4": {
+      "path": "/course-images/fire-safety-mod-4.jpg",
+      "credit": {
+        "title": "Fire Sprinkler Alarm in Butler, PA",
+        "creator": "The Navigators",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=165556227",
+        "provider": "wikimedia"
+      }
+    }
+  },
+  "hazmat-awareness": {
+    "mod-2": {
+      "path": "/course-images/hazmat-awareness-mod-2.jpg",
+      "credit": {
+        "title": "Men wearing a hazmat suit",
+        "creator": "Sergeant Matt Hecht",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "sourceUrl": "https://www.rawpixel.com/image/3578331/free-photo-image-airplane-drill-career",
+        "provider": "rawpixel"
+      }
+    },
+    "mod-3": {
+      "path": "/course-images/hazmat-awareness-mod-3.jpg",
+      "credit": {
+        "title": "Hazardous Materials Awareness Week",
+        "creator": "Alachua County",
+        "license": "PDM",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://www.flickr.com/photos/66143513@N03/54353018223",
+        "provider": "flickr"
+      }
+    },
+    "mod-4": {
+      "path": "/course-images/hazmat-awareness-mod-4.jpg",
+      "credit": {
+        "title": "HAZMAT exercise in Cobb County",
+        "creator": "Georgia National Guard",
+        "license": "BY",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://www.flickr.com/photos/40994485@N04/5436421761",
+        "provider": "flickr"
+      }
+    },
+    "mod-1": {
+      "path": "/course-images/hazmat-awareness-mod-1.jpg",
+      "credit": {
+        "title": "Mannequin in a full-body protective suit at Greifswald NPP (2)",
+        "creator": "Siarhei Besarab",
+        "license": "BY-SA",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=177335121",
+        "provider": "wikimedia"
+      }
+    }
+  },
+  "confined-space": {
+    "mod-3": {
+      "path": "/course-images/confined-space-mod-3.jpg",
+      "credit": {
+        "title": "Underground Storage Tank and Stage II Vapory Recovery System Visit",
+        "creator": "Massachusetts Dept. of Environmental Protection",
+        "license": "BY",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://www.flickr.com/photos/42921580@N06/7950586370",
+        "provider": "flickr"
+      }
+    },
+    "mod-4": {
+      "path": "/course-images/confined-space-mod-4.jpg",
+      "credit": {
+        "title": "Tripod for confined space access",
+        "creator": "Paul J. Morris",
+        "license": "BY-SA",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "sourceUrl": "https://www.flickr.com/photos/32161280@N06/26147516957",
+        "provider": "flickr"
+      }
+    },
+    "mod-1": {
+      "path": "/course-images/confined-space-mod-1.jpg",
+      "credit": {
+        "title": "Environment May Be Harmful To Life",
+        "creator": "Dawn Endico",
+        "license": "BY-SA",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "sourceUrl": "https://www.flickr.com/photos/51035743246@N01/358636892",
+        "provider": "flickr"
+      }
+    },
+    "mod-2": {
+      "path": "/course-images/confined-space-mod-2.jpg",
+      "credit": {
+        "title": "Sewer Worker",
+        "creator": "bionicteaching",
+        "license": "BY-SA",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "sourceUrl": "https://www.flickr.com/photos/29096601@N00/14699776353",
+        "provider": "flickr"
+      }
+    }
+  },
+  "environmental-compliance": {
+    "mod-1": {
+      "path": "/course-images/environmental-compliance-mod-1.jpg",
+      "credit": {
+        "title": "BSEE Increases Safety Inspection Time Offshore and Saves American Taxpayers $20 million",
+        "creator": "bseegov",
+        "license": "PDM",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://www.flickr.com/photos/123443813@N05/26028864137",
+        "provider": "flickr"
+      }
+    },
+    "mod-4": {
+      "path": "/course-images/environmental-compliance-mod-4.jpg",
+      "credit": {
+        "title": "Bureau of Safety and Environmental Enforcement",
+        "creator": "bseegov",
+        "license": "PDM",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://www.flickr.com/photos/123443813@N05/32808459375",
+        "provider": "flickr"
+      }
+    },
+    "mod-2": {
+      "path": "/course-images/environmental-compliance-mod-2.jpg",
+      "credit": {
+        "title": "1987-09-24 WALPOLE - Specialty Convertors = 005",
+        "creator": "Massachusetts Dept. of Environmental Protection",
+        "license": "BY",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://www.flickr.com/photos/42921580@N06/52467567209",
+        "provider": "flickr"
+      }
+    },
+    "mod-3": {
+      "path": "/course-images/environmental-compliance-mod-3.jpg",
+      "credit": {
+        "title": "Air Quality Monitoring Station",
+        "creator": "Jonathan Thacker",
+        "license": "BY-SA",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "sourceUrl": "https://www.geograph.org.uk/photo/2573031",
+        "provider": "geographorguk"
+      }
+    }
+  },
+  "emergency-planning": {
+    "mod-2": {
+      "path": "/course-images/emergency-planning-mod-2.jpg",
+      "credit": {
+        "title": "Minneapolis Public Library Evacuation Drill",
+        "creator": "MPLSArchives",
+        "license": "BY",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://www.flickr.com/photos/133378306@N02/19730521118",
+        "provider": "flickr"
+      }
+    },
+    "mod-4": {
+      "path": "/course-images/emergency-planning-mod-4.jpg",
+      "credit": {
+        "title": "Tanzania Pandemic Disaster Response Exercise, March 2011",
+        "creator": "US Army Africa",
+        "license": "BY",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://www.flickr.com/photos/36281822@N08/5546286750",
+        "provider": "flickr"
+      }
+    },
+    "mod-3": {
+      "path": "/course-images/emergency-planning-mod-3.jpg",
+      "credit": {
+        "title": "Tips to Keep Your Family Calm During an Emergency",
+        "creator": "davianmontoya",
+        "license": "BY",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://www.flickr.com/photos/186264795@N02/49309899406",
+        "provider": "flickr"
+      }
+    },
+    "mod-1": {
+      "path": "/course-images/emergency-planning-mod-1.jpg",
+      "credit": {
+        "title": "Ed Folts, Emergency Operations Center Dispatcher",
+        "creator": "YellowstoneNPS",
+        "license": "PDM",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://www.flickr.com/photos/80223459@N05/50294099523",
+        "provider": "flickr"
+      }
+    }
+  },
+  "industrial-hygiene": {
+    "mod-2": {
+      "path": "/course-images/industrial-hygiene-mod-2.jpg",
+      "credit": {
+        "title": "HML+SNR+NRR hearing protection attenuation",
+        "creator": "AlexChirkin",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=139526742",
+        "provider": "wikimedia"
+      }
+    },
+    "mod-1": {
+      "path": "/course-images/industrial-hygiene-mod-1.jpg",
+      "credit": {
+        "title": "Diaphragm micropump,miniature pump,air sampling pumps",
+        "creator": "Chinamicropump",
+        "license": "BY-SA",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=91165201",
+        "provider": "wikimedia"
+      }
+    },
+    "mod-3": {
+      "path": "/course-images/industrial-hygiene-mod-3.jpg",
+      "credit": {
+        "title": "Fume-hood",
+        "creator": "Giovanna Canu, Sofia Gambaro, Francesca Cirisano, CNR-ICMATE",
+        "license": "BY",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=143052270",
+        "provider": "wikimedia"
+      }
+    },
+    "mod-4": {
+      "path": "/course-images/industrial-hygiene-mod-4.jpg",
+      "credit": {
+        "title": "Expansive green roof system featuring large industrial ventilation ducts",
+        "creator": "Oleg Yunakov",
+        "license": "BY-SA",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=202188481",
+        "provider": "wikimedia"
+      }
+    }
+  },
+  "general-biology": {
+    "mod-3": {
+      "path": "/course-images/general-biology-mod-3.jpg",
+      "credit": {
+        "title": "Leaves from bush",
+        "creator": "Bennyboymothman",
+        "license": "BY",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://www.flickr.com/photos/33398884@N03/15448856550",
+        "provider": "flickr"
+      }
+    },
+    "mod-1": {
+      "path": "/course-images/general-biology-mod-1.jpg",
+      "credit": {
+        "title": "Yeast Cells Under the Microscope",
+        "creator": "BlueShift 12",
+        "license": "BY",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://www.flickr.com/photos/96712513@N07/12947630984",
+        "provider": "flickr"
+      }
+    },
+    "mod-2": {
+      "path": "/course-images/general-biology-mod-2.jpg",
+      "credit": {
+        "title": "Euglossini",
+        "creator": "Carlos Eduardo Joos",
+        "license": "BY",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://www.flickr.com/photos/40181214@N06/51672694506",
+        "provider": "flickr"
+      }
+    },
+    "mod-4": {
+      "path": "/course-images/general-biology-mod-4.jpg",
+      "credit": {
+        "title": "#WOMENINSTEM WEDNESDAY - #CONSERVATIONLANDS15 STYLE: Kingston Range Wilderness, California, by Bob Wick",
+        "creator": "mypubliclands",
+        "license": "BY",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://www.flickr.com/photos/91981596@N06/17134888206",
+        "provider": "flickr"
+      }
+    }
+  },
+  "water-quality": {
+    "mod-1": {
+      "path": "/course-images/water-quality-mod-1.jpg",
+      "credit": {
+        "title": "k4246-12",
+        "creator": "USDAgov",
+        "license": "BY",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://www.flickr.com/photos/41284017@N08/8497816898",
+        "provider": "flickr"
+      }
+    },
+    "mod-4": {
+      "path": "/course-images/water-quality-mod-4.jpg",
+      "credit": {
+        "title": "Orange sediment.",
+        "creator": "FritzFlohrReynolds",
+        "license": "BY-SA",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "sourceUrl": "https://www.flickr.com/photos/81112662@N03/8827109452",
+        "provider": "flickr"
+      }
+    },
+    "mod-3": {
+      "path": "/course-images/water-quality-mod-3.jpg",
+      "credit": {
+        "title": "Dan Everson points out a stream insect",
+        "creator": "USFWS/Southeast",
+        "license": "BY",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://www.flickr.com/photos/41464593@N02/8695414105",
+        "provider": "flickr"
+      }
+    },
+    "mod-2": {
+      "path": "/course-images/water-quality-mod-2.jpg",
+      "credit": {
+        "title": "1904. Section of Laboratory devoted to chemical analysis of water and sewage.",
+        "creator": "Massachusetts Dept. of Environmental Protection",
+        "license": "BY",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://www.flickr.com/photos/42921580@N06/3962371887",
+        "provider": "flickr"
+      }
+    }
+  },
+  "wildlife-conservation": {
+    "mod-1": {
+      "path": "/course-images/wildlife-conservation-mod-1.jpg",
+      "credit": {
+        "title": "Grand Canyon National Park: Black Bear 'Camera Trapped' 0067",
+        "creator": "Grand Canyon NPS",
+        "license": "BY",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://www.flickr.com/photos/50693818@N08/7456310532",
+        "provider": "flickr"
+      }
+    },
+    "mod-2": {
+      "path": "/course-images/wildlife-conservation-mod-2.jpg",
+      "credit": {
+        "title": "Canada 4 dollars Wildlife Habitat Conservation Stamp - Mallards (1985)",
+        "creator": "James St. John",
+        "license": "BY",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://www.flickr.com/photos/47445767@N05/54219990998",
+        "provider": "flickr"
+      }
+    },
+    "mod-4": {
+      "path": "/course-images/wildlife-conservation-mod-4.jpg",
+      "credit": {
+        "title": "Bison herd",
+        "creator": "YellowstoneNPS",
+        "license": "BY",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://www.flickr.com/photos/80223459@N05/7545258246",
+        "provider": "flickr"
+      }
+    },
+    "mod-3": {
+      "path": "/course-images/wildlife-conservation-mod-3.jpg",
+      "credit": {
+        "title": "A park ranger patrolling the alpine.",
+        "creator": "GlacierNPS",
+        "license": "PDM",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://www.flickr.com/photos/43288043@N04/48490285662",
+        "provider": "flickr"
+      }
+    }
+  },
+  "climate-biology": {
+    "mod-2": {
+      "path": "/course-images/climate-biology-mod-2.jpg",
+      "credit": {
+        "title": "Hotter Droughts",
+        "creator": "U.S. Geological Survey",
+        "license": "PDM",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://www.flickr.com/photos/27784370@N05/25350313304",
+        "provider": "flickr"
+      }
+    },
+    "mod-3": {
+      "path": "/course-images/climate-biology-mod-3.jpg",
+      "credit": {
+        "title": "Alaska Interior",
+        "creator": "U.S. Geological Survey",
+        "license": "PDM",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://www.flickr.com/photos/27784370@N05/24718314859",
+        "provider": "flickr"
+      }
+    },
+    "mod-1": {
+      "path": "/course-images/climate-biology-mod-1.jpg",
+      "credit": {
+        "title": "Coral Bleaching",
+        "creator": "NPS Climate Change Response",
+        "license": "PDM",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://www.flickr.com/photos/125029725@N07/14274360077",
+        "provider": "flickr"
+      }
+    },
+    "mod-4": {
+      "path": "/course-images/climate-biology-mod-4.jpg",
+      "credit": {
+        "title": "Pronghorn at Seedskadee National Wildlife Refuge",
+        "creator": "USFWS Mountain Prairie",
+        "license": "PDM",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://www.flickr.com/photos/51986662@N05/51343094378",
+        "provider": "flickr"
+      }
+    }
+  },
+  "disaster-risk-reduction": {
+    "mod-4": {
+      "path": "/course-images/disaster-risk-reduction-mod-4.jpg",
+      "credit": {
+        "title": "Disaster management Jakarta 2 (SEC=UNCLASSIFIED) (10692566744)",
+        "creator": "Josh Estey/AusAID",
+        "license": "BY",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=32167304",
+        "provider": "wikimedia"
+      }
+    },
+    "mod-1": {
+      "path": "/course-images/disaster-risk-reduction-mod-1.jpg",
+      "credit": {
+        "title": "5-day OpenStreetMap Training to Nepal Red Cross Society for Community Based Disaster Risk Reduction (Koshi Basin) Program",
+        "creator": "Kathmandu Living Labs",
+        "license": "BY-SA",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "sourceUrl": "https://www.flickr.com/photos/100666799@N03/13999481782",
+        "provider": "flickr"
+      }
+    },
+    "mod-3": {
+      "path": "/course-images/disaster-risk-reduction-mod-3.jpg",
+      "credit": {
+        "title": "5-day OpenStreetMap Training to Nepal Red Cross Society for Community Based Disaster Risk Reduction (Koshi Basin) Program",
+        "creator": "Kathmandu Living Labs",
+        "license": "BY-SA",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "sourceUrl": "https://www.flickr.com/photos/100666799@N03/13999481782",
+        "provider": "flickr"
+      }
+    },
+    "mod-2": {
+      "path": "/course-images/disaster-risk-reduction-mod-2.jpg",
+      "credit": {
+        "title": "Vicenza flooding Nov.1, 2010",
+        "creator": "US Army Africa",
+        "license": "BY",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://www.flickr.com/photos/36281822@N08/5157191333",
+        "provider": "flickr"
+      }
+    }
+  },
+  "early-warning-systems": {
+    "mod-1": {
+      "path": "/course-images/early-warning-systems-mod-1.jpg",
+      "credit": {
+        "title": "OKC Weather Radar 30 Nov 06",
+        "creator": "Wesley Fryer",
+        "license": "BY-SA",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "sourceUrl": "https://www.flickr.com/photos/31442459@N00/310239717",
+        "provider": "flickr"
+      }
+    },
+    "mod-4": {
+      "path": "/course-images/early-warning-systems-mod-4.jpg",
+      "credit": {
+        "title": "Tornado warning in the wash",
+        "creator": "TheeErin",
+        "license": "BY-SA",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "sourceUrl": "https://www.flickr.com/photos/27073477@N00/2734595233",
+        "provider": "flickr"
+      }
+    },
+    "mod-2": {
+      "path": "/course-images/early-warning-systems-mod-2.jpg",
+      "credit": {
+        "title": "Flood warning siren, Salthouse",
+        "creator": "Pauline E",
+        "license": "BY-SA",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "sourceUrl": "https://www.geograph.org.uk/photo/3158042",
+        "provider": "geographorguk"
+      }
+    },
+    "mod-3": {
+      "path": "/course-images/early-warning-systems-mod-3.jpg",
+      "credit": {
+        "title": "First Data Released from GOES-16 EXIS Instrument Shows Solar Flare",
+        "creator": "NOAASatellites",
+        "license": "PDM",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://www.flickr.com/photos/125201706@N06/31841764464",
+        "provider": "flickr"
+      }
+    }
+  },
+  "risk-assessment": {
+    "mod-2": {
+      "path": "/course-images/risk-assessment-mod-2.jpg",
+      "credit": {
+        "title": "Early Kick Detection Identified as Key to Preventing Loss of Well Control",
+        "creator": "bseegov",
+        "license": "PDM",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://www.flickr.com/photos/123443813@N05/33193210225",
+        "provider": "flickr"
+      }
+    },
+    "mod-3": {
+      "path": "/course-images/risk-assessment-mod-3.jpg",
+      "credit": {
+        "title": "GHG Risk Assessment Workshop, London",
+        "creator": "IHA Central Office",
+        "license": "BY",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://www.flickr.com/photos/64182011@N08/7002840511",
+        "provider": "flickr"
+      }
+    },
+    "mod-4": {
+      "path": "/course-images/risk-assessment-mod-4.jpg",
+      "credit": {
+        "title": "NASA’s Wallops Flight Facility Completes Initial Assessment after Orbital Launch Mishap",
+        "creator": "NASA Goddard Photo and Video",
+        "license": "BY",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://www.flickr.com/photos/24662369@N07/15480199989",
+        "provider": "flickr"
+      }
+    },
+    "mod-1": {
+      "path": "/course-images/risk-assessment-mod-1.jpg",
+      "credit": {
+        "title": "Motorcycle safety ride cruises to Brescia, offers operation basics",
+        "creator": "US Army Africa",
+        "license": "BY",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://www.flickr.com/photos/36281822@N08/8936230762",
+        "provider": "flickr"
+      }
+    }
+  },
+  "quality-management": {
+    "mod-1": {
+      "path": "/course-images/quality-management-mod-1.jpg",
+      "credit": {
+        "title": "Erteksziget ISO 9001 certificate handover at TUV Rheinland Budapest 2026",
+        "creator": "Euszerk25",
+        "license": "BY-SA",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=198344673",
+        "provider": "wikimedia"
+      }
+    },
+    "mod-2": {
+      "path": "/course-images/quality-management-mod-2.jpg",
+      "credit": {
+        "title": "ITALSIDER steel center in Taranto. A worker inside a pipe performing a quality control inspection",
+        "creator": "Unknown authorUnknown author",
+        "license": "BY-SA",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=156109751",
+        "provider": "wikimedia"
+      }
+    },
+    "mod-3": {
+      "path": "/course-images/quality-management-mod-3.jpg",
+      "credit": {
+        "title": "Erteksziget ISO 9001 certificate handover at TUV Rheinland Budapest 2026",
+        "creator": "Euszerk25",
+        "license": "BY-SA",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=198344673",
+        "provider": "wikimedia"
+      }
+    },
+    "mod-4": {
+      "path": "/course-images/quality-management-mod-4.jpg",
+      "credit": {
+        "title": "Erteksziget ISO 9001 certificate handover at TUV Rheinland Budapest 2026",
+        "creator": "Euszerk25",
+        "license": "BY-SA",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=198344673",
+        "provider": "wikimedia"
+      }
+    }
+  },
+  "climate-risk-analysis": {
+    "mod-1": {
+      "path": "/course-images/climate-risk-analysis-mod-1.jpg",
+      "credit": {
+        "title": "Detour 'California Zephyr' : Plattsmouth Nebraska flooding",
+        "creator": "Loco Steve",
+        "license": "BY",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://www.flickr.com/photos/36989019@N08/5993886163",
+        "provider": "flickr"
+      }
+    },
+    "mod-2": {
+      "path": "/course-images/climate-risk-analysis-mod-2.jpg",
+      "credit": {
+        "title": "A WALK ALONG CLONTARF ROAD [IN ORDER TO EXAMINE THE NEW CYCLE PATH AND SEA WALL]-139431",
+        "creator": "infomatique",
+        "license": "BY-SA",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "sourceUrl": "https://www.flickr.com/photos/80824546@N00/28043789498",
+        "provider": "flickr"
+      }
+    },
+    "mod-3": {
+      "path": "/course-images/climate-risk-analysis-mod-3.jpg",
+      "credit": {
+        "title": "Blue Converse on Cracked Land",
+        "creator": "phrawr",
+        "license": "BY",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://www.flickr.com/photos/21115027@N03/5791677223",
+        "provider": "flickr"
+      }
+    },
+    "mod-4": {
+      "path": "/course-images/climate-risk-analysis-mod-4.jpg",
+      "credit": {
+        "title": "Flood protection wall, Selkirk",
+        "creator": "Jim Barton",
+        "license": "BY-SA",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "sourceUrl": "https://www.geograph.org.uk/photo/5408398",
+        "provider": "geographorguk"
+      }
+    }
+  },
+  "workplace-safety": {
+    "mod-2": {
+      "path": "/course-images/workplace-safety-mod-2.jpg",
+      "credit": {
+        "title": "Safety Awareness Campaign - Ergonomics 101",
+        "creator": "NASA Goddard Space Flight Center",
+        "license": "BY",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://www.flickr.com/photos/35278629@N08/8699916696",
+        "provider": "flickr"
+      }
+    },
+    "mod-1": {
+      "path": "/course-images/workplace-safety-mod-1.jpg",
+      "credit": {
+        "title": "Construction Safety Hard Hat Helmet Edited 2020",
+        "creator": "chimpwithcan",
+        "license": "BY",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://www.flickr.com/photos/188454520@N02/49921064556",
+        "provider": "flickr"
+      }
+    },
+    "mod-4": {
+      "path": "/course-images/workplace-safety-mod-4.jpg",
+      "credit": {
+        "title": "Dangerous workplace",
+        "creator": "Sarah M Stewart",
+        "license": "BY",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://www.flickr.com/photos/92632631@N00/2428791757",
+        "provider": "flickr"
+      }
+    },
+    "mod-3": {
+      "path": "/course-images/workplace-safety-mod-3.jpg",
+      "credit": {
+        "title": "01 My decluttered, ergonomic, and healthy Workstation",
+        "creator": "Joy Mystic",
+        "license": "BY",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://www.flickr.com/photos/55391269@N08/6009475649",
+        "provider": "flickr"
+      }
+    }
+  },
+  "environmental-microbiology": {
+    "mod-1": {
+      "path": "/course-images/environmental-microbiology-mod-1.jpg",
+      "credit": {
+        "title": "Bacteria Research",
+        "creator": "Filter Forge",
+        "license": "BY",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://www.flickr.com/photos/93421824@N06/35386660286",
+        "provider": "flickr"
+      }
+    },
+    "mod-2": {
+      "path": "/course-images/environmental-microbiology-mod-2.jpg",
+      "credit": {
+        "title": "Life on a Grain of Sand, 5",
+        "creator": "adonofrio (Biology101.org)",
+        "license": "BY",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://www.flickr.com/photos/48784416@N06/4477409211",
+        "provider": "flickr"
+      }
+    },
+    "mod-3": {
+      "path": "/course-images/environmental-microbiology-mod-3.jpg",
+      "credit": {
+        "title": "Magnolia petal cells",
+        "creator": "kaibara87",
+        "license": "BY",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://www.flickr.com/photos/34745138@N00/4482548444",
+        "provider": "flickr"
+      }
+    },
+    "mod-4": {
+      "path": "/course-images/environmental-microbiology-mod-4.jpg",
+      "credit": {
+        "title": "A Petri dish culture plate",
+        "creator": "Centers for Disease Control and Prevention",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "sourceUrl": "https://www.rawpixel.com/image/2288447/free-photo-image-laboratory-bacteria-petri-dish-blood",
+        "provider": "rawpixel"
+      }
+    }
+  },
+  "humanitarian-logistics": {
+    "mod-1": {
+      "path": "/course-images/humanitarian-logistics-mod-1.jpg",
+      "credit": {
+        "title": "Foreign Secretary Liz Truss visits UNCHR Warehouse",
+        "creator": "UK Government",
+        "license": "BY",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://www.flickr.com/photos/192333790@N05/51984826453",
+        "provider": "flickr"
+      }
+    },
+    "mod-2": {
+      "path": "/course-images/humanitarian-logistics-mod-2.jpg",
+      "credit": {
+        "title": "U.S. relief supplies arrive in Haiti",
+        "creator": "USAID_IMAGES",
+        "license": "BY-SA",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "sourceUrl": "https://www.flickr.com/photos/46658241@N06/4301185482",
+        "provider": "flickr"
+      }
+    },
+    "mod-3": {
+      "path": "/course-images/humanitarian-logistics-mod-3.jpg",
+      "credit": {
+        "title": "Fairchild UC-61K Forwarder (Argus III) 24W-46 FAA Reg. Number N81395",
+        "creator": "Eric Friedebach",
+        "license": "BY",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://commons.wikimedia.org/w/index.php?curid=105150630",
+        "provider": "wikimedia"
+      }
+    },
+    "mod-4": {
+      "path": "/course-images/humanitarian-logistics-mod-4.jpg",
+      "credit": {
+        "title": "Latest aid supplies reach earthquake-hit Nepal from the UK",
+        "creator": "DFID - UK Department for International Development",
+        "license": "BY",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://www.flickr.com/photos/14214150@N02/17132764160",
+        "provider": "flickr"
+      }
+    }
+  }
+}

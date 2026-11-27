@@ -7,7 +7,6 @@ export default function robots(): MetadataRoute.Robots {
     rules: {
       userAgent: "*",
       allow: "/",
-      disallow: ["/rbt/"],
     },
     sitemap: "https://bersinstitute.org/sitemap.xml",
     host: "https://bersinstitute.org",

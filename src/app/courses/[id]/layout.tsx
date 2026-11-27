@@ -1,4 +1,4 @@
-import courses from "@/data/courses/static-data.json";
+import courses from "@/data/courses/catalog.json";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 

@@ -1,9 +1,10 @@
 import type { MetadataRoute } from "next";
-import courses from "@/data/courses/static-data.json";
+import catalog from "@/data/courses/catalog.json";
 
 export const dynamic = "force-static";
 
 const baseUrl = "https://bersinstitute.org";
+const courses = catalog as any[];
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticPages = [
@@ -11,6 +12,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/services",
     "/training",
     "/courses",
+    "/resources",
+    "/rbt/",
     "/portfolio",
     "/blog",
     "/contact",
@@ -26,14 +29,23 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: path === "" ? 1 : 0.7,
   }));
 
-  const coursePages: MetadataRoute.Sitemap = (courses as any[])
-    .filter((course) => course.status === "published")
-    .map((course) => ({
-      url: `${baseUrl}/courses/${course.id}`,
-      lastModified: now,
-      changeFrequency: "monthly" as const,
-      priority: 0.6,
-    }));
+  const coursePages: MetadataRoute.Sitemap = courses.map((course) => ({
+    url: `${baseUrl}/courses/${course.id}`,
+    lastModified: now,
+    changeFrequency: "monthly" as const,
+    priority: 0.6,
+  }));
 
-  return [...pages, ...coursePages];
+  const quizPages: MetadataRoute.Sitemap = courses.flatMap((course) =>
+    course.modules
+      .filter((module: any) => (module.quiz || []).length > 0)
+      .map((module: any) => ({
+        url: `${baseUrl}/courses/${course.id}/quiz/${module.id}`,
+        lastModified: now,
+        changeFrequency: "monthly" as const,
+        priority: 0.4,
+      })),
+  );
+
+  return [...pages, ...coursePages, ...quizPages];
 }

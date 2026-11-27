@@ -1,29 +1,27 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import {
   ArrowLeft,
   Lock,
-  Play,
   Check,
   CheckCircle2,
   ChevronLeft,
   ChevronRight,
   Home,
+  HelpCircle,
+  Camera,
 } from "lucide-react";
-import courses from "@/data/courses/static-data.json";
+import catalog from "@/data/courses/catalog.json";
 
-const list = courses as any[];
+const list = catalog as any[];
 
 export default function LearnPage({ params }: { params: { id: string } }) {
   const course = list.find((c: any) => c.id === params.id) || null;
 
-  const [purchased] = useState<boolean>(() => {
-    if (typeof window === "undefined") return false;
-    const existing = JSON.parse(window.localStorage.getItem("bers_purchases") || "{}");
-    return Boolean(existing[params.id]);
-  });
+  const [purchased, setPurchased] = useState(false);
+  const [ready, setReady] = useState(false);
 
   const allLessons = useMemo(() => {
     if (!course) return [];
@@ -34,20 +32,36 @@ export default function LearnPage({ params }: { params: { id: string } }) {
 
   const [activeIndex, setActiveIndex] = useState(0);
 
-  const [completed, setCompleted] = useState<string[]>(() => {
-    if (typeof window === "undefined") return [];
-    return JSON.parse(window.localStorage.getItem(`bers_progress_${params.id}`) || "[]");
-  });
+  const [completed, setCompleted] = useState<string[]>([]);
+
+  useEffect(() => {
+    if (typeof window === "undefined") return;
+    try {
+      const purchases = JSON.parse(window.localStorage.getItem("bers_purchases") || "{}");
+      setPurchased(Boolean(purchases[params.id]));
+      setCompleted(
+        JSON.parse(window.localStorage.getItem(`bers_progress_${params.id}`) || "[]"),
+      );
+    } catch {
+      setPurchased(false);
+      setCompleted([]);
+    }
+    setReady(true);
+  }, [params.id]);
 
   if (!course) {
     return (
       <div className="flex min-h-screen flex-col items-center justify-center gap-4 pt-20 md:pt-32">
         <p className="text-lg text-slate-500">Course not found</p>
-        <Link href="/courses" className="text-sm text-emerald-600 underline">
+        <Link href="/courses/" className="text-sm text-emerald-600 underline">
           Browse courses
         </Link>
       </div>
     );
+  }
+
+  if (!ready) {
+    return <div className="min-h-screen bg-white pt-20 md:pt-32" />;
   }
 
   if (!purchased) {
@@ -57,7 +71,7 @@ export default function LearnPage({ params }: { params: { id: string } }) {
         <h1 className="text-2xl font-bold text-slate-800">This course is locked</h1>
         <p className="max-w-md text-slate-500">
           Complete the <span className="font-medium text-slate-700">simulated payment</span> to
-          unlock {course.title} and all {allLessons.length} lessons.
+          unlock {course.title} and all {allLessons.length} text lessons.
         </p>
         <div className="flex gap-3">
           <Link
@@ -81,30 +95,16 @@ export default function LearnPage({ params }: { params: { id: string } }) {
     return (
       <div className="flex min-h-screen flex-col items-center justify-center gap-4 px-4 pt-20 text-center md:pt-32">
         <Lock className="h-12 w-12 text-slate-300" />
-        <h1 className="text-2xl font-bold text-slate-800">Lessons coming soon</h1>
-        <p className="max-w-md text-slate-500">
-          {course.title} does not have published lessons yet. Please check back later or
-          contact us for the course schedule.
-        </p>
-        <div className="flex gap-3">
-          <Link
-            href="/courses"
-            className="inline-flex items-center gap-2 rounded-lg border-2 border-slate-200 px-6 py-3 text-sm font-semibold text-slate-700 transition-all hover:border-slate-300"
-          >
-            <ArrowLeft className="h-4 w-4" /> Back to courses
-          </Link>
-          <Link
-            href={`/contact?service=${encodeURIComponent(course.title)}`}
-            className="inline-flex items-center gap-2 rounded-lg bg-primary px-6 py-3 text-sm font-semibold text-white transition-all hover:bg-primary-700 hover:shadow-lg"
-          >
-            Ask about this course
-          </Link>
-        </div>
+        <h1 className="text-2xl font-bold text-slate-500">Lessons coming soon</h1>
+        <Link href="/courses/" className="text-sm text-emerald-600 underline">
+          Back to courses
+        </Link>
       </div>
     );
   }
 
   const lesson = allLessons[activeIndex];
+  const activeModule = course.modules.find((m: any) => m.id === lesson.moduleId);
   const isCompleted = completed.includes(lesson.id);
   const progress = Math.round((completed.length / allLessons.length) * 100);
 
@@ -125,11 +125,10 @@ export default function LearnPage({ params }: { params: { id: string } }) {
   return (
     <main className="min-h-screen bg-white pt-20 md:pt-32">
       <div className="section-container py-8">
-        {/* Top bar */}
         <div className="flex flex-col gap-3 border-b border-slate-100 pb-5 sm:flex-row sm:items-center sm:justify-between">
           <div className="flex items-center gap-3">
             <Link
-              href="/courses"
+              href="/courses/"
               className="flex h-9 w-9 items-center justify-center rounded-lg text-slate-400 transition-colors hover:bg-slate-100 hover:text-slate-600"
               aria-label="Back to courses"
             >
@@ -137,7 +136,7 @@ export default function LearnPage({ params }: { params: { id: string } }) {
             </Link>
             <div>
               <h1 className="text-lg font-bold text-slate-800 sm:text-xl">{course.title}</h1>
-              <p className="text-xs text-slate-400">Courses</p>
+              <p className="text-xs text-slate-400">Courses · Text lessons</p>
             </div>
           </div>
           <div className="w-full sm:w-64">
@@ -157,21 +156,18 @@ export default function LearnPage({ params }: { params: { id: string } }) {
         </div>
 
         <div className="mt-6 grid gap-6 lg:grid-cols-3">
-          {/* Curriculum */}
           <aside className="lg:col-span-1">
             <div className="rounded-xl border border-slate-200">
               <div className="border-b border-slate-100 p-4">
                 <h2 className="text-sm font-bold text-slate-800">Course content</h2>
                 <p className="mt-0.5 text-xs text-slate-400">
-                  {course.modules?.length || 0} modules · {allLessons.length} lessons
+                  {course.modules.length} modules · {allLessons.length} lessons
                 </p>
               </div>
               <div className="max-h-[70vh] overflow-y-auto p-2">
-                {course.modules?.map((m: any) => {
+                {course.modules.map((m: any) => {
                   const moduleLessons = allLessons.filter((l: any) => l.moduleId === m.id);
-                  const moduleDone = moduleLessons.filter((l: any) =>
-                    completed.includes(l.id),
-                  ).length;
+                  const moduleDone = moduleLessons.filter((l: any) => completed.includes(l.id)).length;
                   return (
                     <div key={m.id} className="mb-2 rounded-lg p-2 hover:bg-slate-50">
                       <p className="px-1 text-[11px] font-semibold uppercase tracking-wide text-emerald-700">
@@ -179,7 +175,7 @@ export default function LearnPage({ params }: { params: { id: string } }) {
                       </p>
                       <p className="px-1 text-xs font-medium text-slate-600">{m.title}</p>
                       <p className="mt-0.5 px-1 text-[11px] text-slate-400">
-                        {moduleDone}/{moduleLessons.length} · {m.description}
+                        {moduleDone}/{moduleLessons.length} lessons
                       </p>
                       <ul className="mt-1.5 space-y-0.5">
                         {moduleLessons.map((l: any, li: number) => {
@@ -212,6 +208,14 @@ export default function LearnPage({ params }: { params: { id: string } }) {
                           );
                         })}
                       </ul>
+                      {(m.quiz || []).length > 0 && (
+                        <Link
+                          href={`/courses/${course.id}/quiz/${m.id}/`}
+                          className="mt-2 inline-flex items-center gap-1 rounded-md bg-emerald-50 px-2 py-1 text-[11px] font-semibold text-emerald-700 hover:bg-emerald-100"
+                        >
+                          <HelpCircle className="h-3 w-3" /> Module quiz
+                        </Link>
+                      )}
                     </div>
                   );
                 })}
@@ -219,7 +223,6 @@ export default function LearnPage({ params }: { params: { id: string } }) {
             </div>
           </aside>
 
-          {/* Lesson player */}
           <section className="lg:col-span-2">
             <div className="rounded-xl border border-slate-200">
               <div className="border-b border-slate-100 p-5">
@@ -229,22 +232,60 @@ export default function LearnPage({ params }: { params: { id: string } }) {
                 <h2 className="mt-1 text-xl font-bold text-slate-800">{lesson.title}</h2>
               </div>
 
-              <div className="min-h-72 p-6">
-                <div className="aspect-video rounded-xl bg-gradient-to-br from-emerald-100 to-slate-100 flex items-center justify-center">
-                  <div className="text-center">
-                    <Play className="mx-auto mb-3 h-14 w-14 text-slate-300" />
-                    <p className="text-sm text-slate-400">Video lesson coming soon</p>
-                  </div>
-                </div>
+              {activeModule?.image && (
+                <figure className="border-b border-slate-100">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={activeModule.image}
+                    alt={activeModule.imageCredit?.title || activeModule.title}
+                    className="h-56 w-full object-cover"
+                  />
+                  {activeModule.imageCredit && (
+                    <figcaption className="flex flex-wrap items-center gap-1 bg-slate-50 px-5 py-2 text-[11px] text-slate-400">
+                      <Camera className="h-3 w-3" /> Photo:
+                      <a
+                        href={activeModule.imageCredit.sourceUrl || activeModule.imageCredit.licenseUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="underline hover:text-slate-600"
+                      >
+                        {activeModule.imageCredit.title}
+                      </a>
+                      <span>· {activeModule.imageCredit.creator} ·</span>
+                      <a
+                        href={activeModule.imageCredit.licenseUrl || activeModule.imageCredit.sourceUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="underline hover:text-slate-600"
+                      >
+                        {activeModule.imageCredit.license}
+                      </a>
+                    </figcaption>
+                  )}
+                </figure>
+              )}
 
-                <div className="mt-6 space-y-4 leading-relaxed text-slate-600">
+              <div className="min-h-72 p-6">
+                <p className="mb-4 text-xs font-semibold uppercase tracking-widest text-emerald-700">
+                  Text lesson {lesson.order} of {allLessons.filter((l: any) => l.moduleId === lesson.moduleId).length}
+                </p>
+                <div className="space-y-4 leading-relaxed text-slate-600">
                   {(lesson.content || "")
-                    .split(". ")
+                    .split(/\n\n/)
                     .filter(Boolean)
-                    .map((sentence: string, i: number) => (
-                      <p key={i}>{sentence.trim()}.</p>
+                    .map((paragraph: string, i: number) => (
+                      <p key={i}>{paragraph.trim()}</p>
                     ))}
                 </div>
+
+                {(activeModule?.quiz || []).length > 0 && (
+                  <Link
+                    href={`/courses/${course.id}/quiz/${activeModule.id}/`}
+                    className="mt-6 inline-flex items-center gap-2 rounded-lg border border-emerald-200 bg-emerald-50 px-4 py-2 text-sm font-semibold text-emerald-700 hover:bg-emerald-100"
+                  >
+                    <HelpCircle className="h-4 w-4" /> Take the quiz for this module
+                  </Link>
+                )}
               </div>
 
               <div className="flex flex-col gap-3 border-t border-slate-100 p-5 sm:flex-row sm:items-center sm:justify-between">
@@ -290,16 +331,16 @@ export default function LearnPage({ params }: { params: { id: string } }) {
               <div className="mt-6 flex flex-col items-center gap-3 rounded-xl border border-emerald-200 bg-emerald-50 p-6 text-center">
                 <CheckCircle2 className="h-10 w-10 text-emerald-500" />
                 <h3 className="font-bold text-emerald-800">
-                  Congratulations! You completed the course
+                  Congratulations! You completed the lessons
                 </h3>
                 <p className="max-w-md text-sm text-emerald-700">
-                  You completed {course.title}. Well done.
+                  Review the module quizzes to confirm what you learned.
                 </p>
                 <Link
-                  href="/courses"
+                  href={`/courses/${course.id}/quiz/${course.modules[0].id}/`}
                   className="inline-flex items-center gap-2 rounded-lg bg-emerald-600 px-6 py-2.5 text-sm font-semibold text-white transition-all hover:bg-emerald-700"
                 >
-                  <Home className="h-4 w-4" /> Browse more courses
+                  <Home className="h-4 w-4" /> Go to module quizzes
                 </Link>
               </div>
             )}

@@ -13,7 +13,7 @@ import {
   ListChecks,
   Award,
 } from "lucide-react";
-import courses from "@/data/courses/static-data.json";
+import courses from "@/data/courses/catalog.json";
 
 const list = courses as any[];
 
