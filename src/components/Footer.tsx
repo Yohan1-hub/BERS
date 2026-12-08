@@ -29,6 +29,7 @@ const footerLinks = [
       { label: "Partnerships", href: "/contact?service=Partnerships" },
       { label: "Research", href: "/blog" },
       { label: "Resources", href: "/resources" },
+      { label: "Art Gallery", href: "/gallery" },
       { label: "Careers", href: "/contact?service=Careers" },
     ],
   },

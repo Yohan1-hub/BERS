@@ -13,6 +13,7 @@ const mainLinks = [
   { label: "Methodology", href: "#methodology", anchor: true },
   { label: "Services", href: "/services", anchor: false },
   { label: "Training", href: "/training", anchor: false },
+  { label: "Gallery", href: "/gallery", anchor: false },
 ];
 
 const moreLinks = [

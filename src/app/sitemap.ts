@@ -14,6 +14,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/courses",
     "/resources",
     "/rbt/",
+    "/gallery",
     "/portfolio",
     "/blog",
     "/contact",
