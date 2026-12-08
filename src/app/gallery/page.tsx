@@ -25,7 +25,7 @@ const ui = {
     subtitle:
       "41 dibujos originales de Yohan Ariza. Elige el que más te conmueva y conviértelo en bosque, agua y futuro.",
     intro:
-      "Cada obra tiene una técnica y una historia ambiental. Tu donación apoya la reforestación en Santander, Colombia, y la construcción de un parque natural en la Provincia de Vélez para proteger las fuentes de agua.",
+      "Cada obra tiene una técnica, una historia y un contexto ambiental global: qué le ocurre hoy a esa especie o paisaje en todo el mundo. Tu donación apoya la reforestación en Santander, Colombia, y la construcción de un parque natural en la Provincia de Vélez para proteger las fuentes de agua.",
     languageLabel: "Idioma",
     howTitle: "Cómo participar",
     steps: [
@@ -57,7 +57,7 @@ const ui = {
     subtitle:
       "41 original drawings by Yohan Ariza. Choose the one that moves you and turn it into forest, water, and future.",
     intro:
-      "Every work has a medium and an environmental story. Your donation supports reforestation in Santander, Colombia, and the creation of a natural park in the Vélez Province to protect water sources.",
+      "Every work has a medium, a story, and a global environmental context: what is happening today to that species or landscape around the world. Your donation supports reforestation in Santander, Colombia, and the creation of a natural park in the Vélez Province to protect water sources.",
     languageLabel: "Language",
     howTitle: "How to take part",
     steps: [
@@ -219,8 +219,8 @@ export default function GalleryPage() {
                 </h2>
                 <p className="mt-2 text-slate-500">
                   {lang === "es"
-                    ? "Haz clic en una obra para leer su técnica y su historia ambiental."
-                    : "Click any artwork to read its medium and environmental story."}
+                    ? "Haz clic en una obra para leer su técnica y el contexto global de la especie o el paisaje."
+                    : "Click any artwork to read its medium and the global context of the species or landscape."}
                 </p>
               </div>
               <div className="flex items-center gap-2 text-sm font-medium text-emerald-700">
