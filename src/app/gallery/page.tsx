@@ -14,6 +14,7 @@ import {
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { galleryDrawings, type GalleryDrawing } from "@/data/gallery-drawings";
+import { galleryContext } from "@/data/gallery-context";
 
 type Lang = "es" | "en";
 
@@ -38,6 +39,7 @@ const ui = {
     donate: "DONAR",
     medium: "Técnica",
     story: "Por qué la dibujé",
+    contextTitle: "Qué está pasando hoy",
     close: "Cerrar",
     chooseThis: "Elegir esta obra",
     chosen: "Obra elegida ✓",
@@ -69,6 +71,7 @@ const ui = {
     donate: "DONATE",
     medium: "Medium",
     story: "Why I drew it",
+    contextTitle: "What is happening today",
     close: "Close",
     chooseThis: "Choose this artwork",
     chosen: "Artwork chosen ✓",
@@ -92,6 +95,13 @@ function mediumOf(art: GalleryDrawing, lang: Lang) {
 
 function storyOf(art: GalleryDrawing, lang: Lang) {
   return lang === "es" ? art.storyEs : art.storyEn;
+}
+
+function contextOf(art: GalleryDrawing, lang: Lang) {
+  const entry = galleryContext[art.id];
+  if (!entry) return null;
+  const text = lang === "es" ? entry.es : entry.en;
+  return text?.trim() ? text : null;
 }
 
 function donateHref(art: GalleryDrawing, lang: Lang) {
@@ -118,6 +128,7 @@ export default function GalleryPage() {
     () => galleryDrawings.find((art) => art.id === favoriteId) ?? null,
     [favoriteId],
   );
+  const activeContext = active ? contextOf(active, lang) : null;
 
   useEffect(() => {
     const onKeyDown = (event: KeyboardEvent) => {
@@ -396,6 +407,17 @@ export default function GalleryPage() {
                   <p className="mt-3 text-base leading-relaxed text-slate-600">
                     {storyOf(active, lang)}
                   </p>
+
+                  {activeContext && (
+                    <>
+                      <h3 className="mt-8 text-sm font-bold uppercase tracking-wider text-slate-400">
+                        {t.contextTitle}
+                      </h3>
+                      <p className="mt-3 whitespace-pre-line text-base leading-relaxed text-slate-600">
+                        {activeContext}
+                      </p>
+                    </>
+                  )}
 
                   <div className="mt-8 rounded-2xl border border-emerald-200 bg-emerald-50 p-5">
                     <div className="flex items-center gap-2 text-emerald-700">
